@@ -1,13 +1,14 @@
+<!-- ==================== 1. ANIMATION & HEADER SECTION ==================== -->
 <div align="center">
-  <!-- Pixel Art Workspace Banner -->
-  <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/5eeea355389655.59822ff824b72.gif" width="100%" alt="Developer Workspace Banner" />
+  <!-- Upper Coding Pixel-Art Animation Banner -->
+  <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/5eeea355389655.59822ff824b72.gif" width="100%" alt="Coding Workspace Animation" />
 
-  <!-- Gradient Capsule Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:4B0082,100:008080&height=180&section=header&text=Raju%20Kumar&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20MERN%20%7C%20Real-Time%20Systems%20%26%20AI%20Developer&descSize=18&descAlignY=60" width="100%" />
+  <!-- Large Gradient Name & Role Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:4B0082,100:008080&height=200&section=header&text=Raju%20Kumar&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20MERN%20%7C%20Java%20%26%20Real-Time%20Systems%20Developer&descSize=20&descAlignY=62" width="100%" />
 
-  <!-- Typing Animation -->
+  <!-- Animated Typing Line -->
   <a href="https://raju-portfolio-sepia.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Raju+Kumar+%F0%9F%91%8B;Building+Scalable+Full-Stack+%26+Real-Time+Apps;MERN+%7C+WebSockets+%7C+WebRTC+%7C+Java+DSA" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey+there!+I'm+Raju+Kumar+%F0%9F%91%8B;Building+Scalable+Full-Stack+%26+Real-Time+Apps;React+19+%7C+Node.js+%7C+Socket.io+%7C+WebRTC+%7C+Java+DSA" alt="Typing SVG" />
   </a>
 </div>
 
@@ -22,6 +23,9 @@
   <a href="https://github.com/raju95yadav" target="_blank">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://leetcode.com/u/kumarraju95" target="_blank">
+    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
   <a href="https://raju-portfolio-sepia.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
@@ -29,6 +33,7 @@
 
 ---
 
+<!-- ==================== 2. ABOUT ME SECTION ==================== -->
 ### 👨‍💻 About Me
 
 <table>
@@ -40,14 +45,15 @@ const raju = {
   name: "Raju Kumar",
   role: "Full-Stack MERN & Real-Time Developer",
   education: "B.Tech CSE '27 @ GGV Bilaspur",
+  internship: "Research Intern @ NIT Jamshedpur",
   location: "India 🇮🇳",
   available: true,
   skills: [
+    "Java & DSA",
     "React 19 & Vite",
     "Node.js & Express 5",
     "MongoDB & Redis",
-    "Socket.io & WebRTC",
-    "Java & DSA"
+    "Socket.io & WebRTC"
   ],
-  motto: "Architect. Build. Ship. Scale! 🚀"
+  motto: "Build. Learn. Ship. Repeat! 🚀"
 };
