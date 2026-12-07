@@ -1,6 +1,12 @@
 <!-- ==================== 1. ANIMATION & HEADER SECTION ==================== -->
 
-![MasterHead](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)
+<div align="center">
+  <img
+    src="https://github.com/user-attachments/assets/a7605427-fa69-416f-85ec-955ea51490c1"
+    width="100%"
+    alt="Raju Kumar Coding Workspace Animation"
+  />
+</div>
 
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Raju%20Kumar&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Java%20%7C%20MERN%20Stack%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=20"
